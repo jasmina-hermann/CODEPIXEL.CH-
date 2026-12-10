@@ -1,3 +1,6 @@
+import { readdir, writeFile } from "node:fs/promises";
+import { fileURLToPath } from "node:url";
+import { join } from "node:path";
 import mdx from "@astrojs/mdx";
 import react from "@astrojs/react";
 import sitemap from "@astrojs/sitemap";
@@ -53,9 +56,6 @@ const maintenanceIntegration = {
   hooks: {
     "astro:build:done": async ({ dir }) => {
       if (!maintenanceMode) return;
-      const { readdir, writeFile } = await import("node:fs/promises");
-      const { fileURLToPath } = await import("node:url");
-      const { join } = await import("node:path");
       const root = fileURLToPath(dir);
       async function replacePages(folder) {
         for (const entry of await readdir(folder, { withFileTypes: true })) {
