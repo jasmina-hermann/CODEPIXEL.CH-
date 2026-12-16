@@ -25,7 +25,7 @@ features:
   - title: SEO und Performance von Anfang an
     track: "Mehr Sichtbarkeit"
     content: Saubere Technik, verständliche Inhalte und eine starke Struktur bilden die Grundlage für nachhaltige Auffindbarkeit.
-    image: "/images/features/feature-3.png"
+    image: "/images/features/feature-3.svg"
     bullet_points:
       - "Technische SEO-Basis"
       - "Performance-Optimierung"
