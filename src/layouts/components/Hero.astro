@@ -60,7 +60,7 @@ const rotatingPrefix: string = data.rotating_prefix ?? "";
           }
           <!-- TITLE -->
           <h1 id="hero-title" class="hero-text cp-hero-title mb-5! md:mb-6!">
-            <span set:html={markdownify(data.title).__html} />
+            {data.title && <span set:html={markdownify(data.title).__html} />}
             {
               rotatingWords.length > 0 && (
                 <span class="cp-rotator-line">
@@ -288,6 +288,10 @@ const rotatingPrefix: string = data.rotating_prefix ?? "";
   .cp-rotator-line {
     display: block;
     margin-top: 0.3em;
+  }
+
+  .cp-rotator-line:first-child {
+    margin-top: 0;
   }
 
   .cp-rotator {

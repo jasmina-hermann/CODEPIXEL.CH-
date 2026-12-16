@@ -2,7 +2,6 @@
 import Base from "@/layouts/Base.astro";
 import Reveal from "@/components/Reveal.astro";
 import SectionHeader from "@/components/SectionHeader.astro";
-import CallToAction from "@/partials/CallToAction.astro";
 import GoogleReviews from "@/partials/GoogleReviews";
 import PageHeader from "@/partials/PageHeader.astro";
 import TrustedClients from "@/partials/TrustedClients";
@@ -75,15 +74,6 @@ const team = [
   },
 ];
 
-const callToAction = {
-  frontmatter: {
-    enable: true,
-    title: "Lernen wir uns <span class='heading-script-accent'>kennen</span>",
-    description:
-      "Erzählen Sie uns, was Sie beschäftigt. Im kostenlosen Erstgespräch finden wir gemeinsam heraus, wie wir Sie unterstützen können.",
-    button: { enable: true, label: "Erstgespräch vereinbaren", link: "/kontakt" },
-  },
-};
 ---
 
 <Base title={title} meta_title={title} description={description}>
@@ -236,7 +226,6 @@ const callToAction = {
   <!-- Google Bewertungen -->
   <GoogleReviews client:visible />
 
-  <CallToAction data={callToAction} />
   <Reveal />
 </Base>
 

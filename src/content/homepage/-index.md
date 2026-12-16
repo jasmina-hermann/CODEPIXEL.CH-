@@ -1,7 +1,10 @@
 ---
 banner:
-  title: |
-    Wir erstellen <mark>Webseiten</mark>.
+  rotating_prefix: "Wir erstellen"
+  rotating_words:
+    - "Webseiten"
+    - "Software"
+    - "Apps"
   subtitle: "Webseiten, Software & Apps"
   content:
     - "Codepixel entwickelt moderne Webseiten, individuelle Software und Apps für Unternehmen in der Schweiz und im DACH-Raum."
