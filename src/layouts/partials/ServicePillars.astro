@@ -1,39 +1,23 @@
 ---
 import SectionHeader from "@/components/SectionHeader.astro";
 
-// Die vier Kernleistungen von Codepixel. Texte hier direkt anpassen.
+// Die zwei Kernleistungen von Codepixel. Texte hier direkt anpassen.
 const pillars = [
   {
     key: "web",
     href: "/leistungen/webseiten",
     number: "01",
     title: "Webseiten, die Anfragen bringen",
-    text: "Individuelles Design, schnelle Technik und eine klare Nutzerführung, die Besucher zu Kunden macht.",
-    points: ["Individuelles Webdesign", "SEO & Google-Profil", "Mehrsprachig & mit Blog"],
+    text: "Individuelles Design, schnelle Ladezeiten und eine klare Nutzerführung, die Besucher zu Kunden macht. Auf Handy, Tablet und Desktop.",
+    points: ["Individuelles Webdesign", "SEO & Google-Profil", "Mehrsprachig & mit Blog", "Wartung & Support"],
   },
   {
     key: "software",
     href: "/leistungen/software",
     number: "02",
     title: "Software & Apps nach Mass",
-    text: "Programme und Apps, die genau zu Ihren Abläufen passen, statt Ihr Team an Standardlösungen anzupassen.",
-    points: ["Web-Apps & Kundenportale", "Mobile Apps", "Interne Tools & Dashboards"],
-  },
-  {
-    key: "process",
-    href: "/leistungen/prozesscoaching",
-    number: "03",
-    title: "Prozesscoaching",
-    text: "Wir verbessern Ihre Abläufe, automatisieren Handarbeit und begleiten Ihr Team, bis alles im Alltag sitzt.",
-    points: ["Prozess-Analyse", "Automatisierung (z. B. Bexio)", "Coaching & Schulung im Team"],
-  },
-  {
-    key: "finance",
-    href: "/leistungen/buchhaltung",
-    number: "04",
-    title: "Buchhaltung, Administration & HR",
-    text: "Buchhaltung, Löhne, Personal und Büro aus einer Hand, digital organisiert und mit klarem Überblick.",
-    points: ["Finanzbuchhaltung & MWST", "Löhne & Personaladministration", "Büroorganisation"],
+    text: "Programme und Apps, die genau zu Ihren Abläufen passen, statt Ihr Team an Standardlösungen anzupassen. Von der Idee bis zum Launch.",
+    points: ["Web-Apps & Kundenportale", "Mobile Apps", "Interne Tools & Dashboards", "Schnittstellen zu bestehenden Systemen"],
   },
 ];
 ---
@@ -44,7 +28,7 @@ const pillars = [
       <div class="container-padding-y container-padding-x">
         <SectionHeader
           badge="Was wir für Sie tun"
-          title="Vier Wege zu mehr <span class='heading-script-accent'>Wirkung</span>"
+          title="Zwei Wege zu mehr <span class='heading-script-accent'>Wirkung</span>"
         />
 
         <div class="cp-pillars">
@@ -77,33 +61,6 @@ const pillars = [
                         <span class="v-ok">✓ Build erfolgreich</span>
                       </div>
                     )}
-                    {pillar.key === "process" && (
-                      <svg viewBox="0 0 240 120" class="v-flow">
-                        <path class="v-path" d="M40 60 C 80 10, 120 10, 120 60 S 160 110, 200 60" />
-                        <circle class="v-node" cx="40" cy="60" r="14" />
-                        <circle class="v-node" cx="120" cy="60" r="14" style="--d:1" />
-                        <circle class="v-node" cx="200" cy="60" r="14" style="--d:2" />
-                        <circle class="v-packet" r="5">
-                          <animateMotion dur="2.6s" repeatCount="indefinite" path="M40 60 C 80 10, 120 10, 120 60 S 160 110, 200 60" />
-                        </circle>
-                        <text x="40" y="64" text-anchor="middle">A</text>
-                        <text x="120" y="64" text-anchor="middle">⚙</text>
-                        <text x="200" y="64" text-anchor="middle">✓</text>
-                      </svg>
-                    )}
-                    {pillar.key === "finance" && (
-                      <div class="v-chart">
-                        <span style="--h:28%;--d:0" />
-                        <span style="--h:42%;--d:1" />
-                        <span style="--h:38%;--d:2" />
-                        <span style="--h:60%;--d:3" />
-                        <span style="--h:78%;--d:4" />
-                        <span style="--h:94%;--d:5" />
-                        <svg viewBox="0 0 100 60" preserveAspectRatio="none" class="v-trend">
-                          <path d="M4 50 L 22 40 L 40 43 L 58 28 L 76 16 L 96 4" />
-                        </svg>
-                      </div>
-                    )}
                   </div>
 
                   <div class="cp-pillar-head">
@@ -132,8 +89,10 @@ const pillars = [
 <style>
   .cp-pillars {
     display: grid;
-    grid-template-columns: repeat(4, minmax(0, 1fr));
-    gap: 0.9rem;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.25rem;
+    max-width: 62rem;
+    margin-inline: auto;
     perspective: 1200px;
   }
 
