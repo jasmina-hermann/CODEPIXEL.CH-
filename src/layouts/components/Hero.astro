@@ -27,7 +27,7 @@ const rotatingPrefix: string = data.rotating_prefix ?? "";
 
   <div class="main-container relative z-2">
     <div class="container px-0 relative">
-      <div class="container-padding-y pb-16 px-0 relative">
+      <div class="py-14 md:py-20 px-0 relative">
         <div class="flex justify-center items-center flex-col text-center px-4">
           <!-- BADGE -->
           {
@@ -59,7 +59,7 @@ const rotatingPrefix: string = data.rotating_prefix ?? "";
             )
           }
           <!-- TITLE -->
-          <h1 id="hero-title" class="hero-text mb-12! md:mb-20!">
+          <h1 id="hero-title" class="hero-text cp-hero-title mb-5! md:mb-6!">
             <span set:html={markdownify(data.title).__html} />
             {
               rotatingWords.length > 0 && (
@@ -251,15 +251,22 @@ const rotatingPrefix: string = data.rotating_prefix ?? "";
     -webkit-background-clip: text;
   }
 
+  /* Kompakter, dezenter Titel */
+  .cp-hero-title {
+    font-size: clamp(2rem, 4.2vw, 3.25rem);
+    line-height: 1.15;
+  }
+
   .cp-hero-copy {
     display: grid;
-    gap: 1rem;
+    gap: 0.6rem;
   }
 
   .cp-hero-subtitle {
-    font-size: 1.3rem;
+    font-size: 1.1rem;
     font-weight: 600;
-    color: #fff8e8;
+    letter-spacing: 0.02em;
+    color: #ffad16;
   }
 
   .cp-hero-closing {
