@@ -69,9 +69,7 @@ const findPhoto = (base: string) => {
 const team = [
   {
     name: "Jasmina Hermann",
-    nickname: "Organisationstalent",
     role: "Inhaberin",
-    text: "Sie plant, strukturiert und setzt um. Als Inhaberin behält sie Webseiten, Software und Abläufe im Blick, damit am Ende alles zusammenpasst.",
     initials: "JH",
     photo: "/images/jasmina-portrait.webp.jpg",
   },
@@ -164,10 +162,8 @@ const callToAction = {
                       <span class="team-initials" aria-hidden="true">{member.initials}</span>
                     )}
                   </div>
-                  <p class="team-nick">{member.nickname}</p>
                   <h3>{member.name}</h3>
                   <p class="team-role">{member.role}</p>
-                  <p class="team-text">{member.text}</p>
                 </article>
               ))
             }
@@ -209,11 +205,13 @@ const callToAction = {
         <div class="container-padding-y container-padding-x">
           <SectionHeader
             badge="Was wir tun"
-            title="Vier Bereiche, ein <span class='heading-script-accent'>Ansprechpartner</span>"
+            title="Zwei Bereiche, ein <span class='heading-script-accent'>Ansprechpartner</span>"
           />
-          <div class="cpx-links">
+          <div class="cpx-links" style="max-width: 52rem; margin-inline: auto;">
             {
-              services.map((service, i) => (
+              services
+                .filter((service) => ["webseiten", "software"].includes(service.slug))
+                .map((service, i) => (
                 <a
                   href={`/leistungen/${service.slug}`}
                   class="cpx-link"

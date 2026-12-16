@@ -57,46 +57,6 @@
       }
     },
     {
-      "name": "Prozesscoaching",
-      "url": "/leistungen/prozesscoaching",
-      "hasChildren": true,
-      "mega_menu": {
-        "mega_menu_title": "Prozesscoaching",
-        "page_title": "",
-        "mega_menu_groups": [
-          [
-            {
-              "name": "Prozesse & Coaching",
-              "url": "/leistungen/prozesscoaching",
-              "description": "Abläufe verbessern, Team begleiten",
-              "icon": "HiOutlineChartBar"
-            },
-            {
-              "name": "Preise & Pakete",
-              "url": "/leistungen/prozesscoaching#preise",
-              "description": "Prozess-Check, Coaching, Begleitung",
-              "icon": "HiOutlineTag"
-            }
-          ],
-          [
-            {
-              "name": "Buchhaltung, Administration & HR",
-              "url": "/leistungen/buchhaltung",
-              "description": "Zahlen, Löhne und Personal im Griff",
-              "icon": "HiOutlineCalculator"
-            },
-            {
-              "name": "Preise & Pakete",
-              "url": "/leistungen/buchhaltung#preise",
-              "description": "Einrichtung, laufend, mit Löhnen & HR",
-              "icon": "HiOutlineTag"
-            }
-          ]
-        ],
-        "page_links": []
-      }
-    },
-    {
       "name": "Über uns",
       "url": "/ueber-uns"
     }
@@ -117,14 +77,6 @@
     {
       "name": "Software & Apps",
       "url": "/leistungen/software"
-    },
-    {
-      "name": "Prozesscoaching",
-      "url": "/leistungen/prozesscoaching"
-    },
-    {
-      "name": "Buchhaltung & HR",
-      "url": "/leistungen/buchhaltung"
     },
     {
       "name": "Preise",
